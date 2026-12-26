@@ -16,7 +16,7 @@ jobs:
       - name: Unpack project archive
         run: |
           if [ -f owghat-faal.zip ]; then
-            unzip -o owghat-faal.zip
+            python3 -m zipfile -e owghat-faal.zip .
           fi
 
       - name: Set up JDK 17
